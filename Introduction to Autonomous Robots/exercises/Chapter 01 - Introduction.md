@@ -1,3 +1,18 @@
+# Chapter 01 - Introduction
+
+**Source:** Nikolaus Correll et al. (October 4, 2026). *Introduction to Autonomous Robots* (v3.0). The MIT Press.
+
+## Outline
+
+1. [Sensors for Ratslife](#exercise-1---sensors-for-ratslife)
+2. [Robots at Home](#exercise-2---robots-at-home)
+3. [A Mechanical Clock](#exercise-3---a-mechanical-clock)
+4. [Robotics in Industry](#exercise-4---robotics-in-industry)
+5. [Sensing While Grasping](#exercise-5---sensing-while-grasping)
+6. [Planning for Vacuuming and Mowing](#exercise-6---planning-for-vacuuming-and-mowing)
+7. [Sensors for an Autonomous Car](#exercise-7---sensors-for-an-autonomous-car)
+8. [Line Following](#exercise-8---line-following)
+
 ## Exercise 1 - Sensors for Ratslife
 
 ### Question
@@ -92,11 +107,11 @@ Which industries are currently being transformed?
 
 ### Answer
 
-| Part of the question | Examples |
-| --- | --- |
-| Early adoption | Automotive manufacturing was an early adopter. In 1961, General Motors installed Unimate to handle hot die-cast metal parts. Robots later became important for welding, painting, and material handling. |
-| Major changes through robotics | Automotive and electronics manufacturing use robots extensively for repetitive production tasks, improving speed, precision, and consistency. |
-| Current transformation | Logistics uses mobile robots to transport goods in warehouses. Healthcare uses surgical robots to assist surgeons during procedures. These applications are changing particular tasks rather than automating entire industries. |
+| Part of the question           | Examples                                                                                                                                                                                                                        |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Early adoption                 | Automotive manufacturing was an early adopter. In 1961, General Motors installed Unimate to handle hot die-cast metal parts. Robots later became important for welding, painting, and material handling.                        |
+| Major changes through robotics | Automotive and electronics manufacturing use robots extensively for repetitive production tasks, improving speed, precision, and consistency.                                                                                   |
+| Current transformation         | Logistics uses mobile robots to transport goods in warehouses. Healthcare uses surgical robots to assist surgeons during procedures. These applications are changing particular tasks rather than automating entire industries. |
 
 ### Takeaway
 
@@ -175,16 +190,16 @@ then discuss sensors that could capture it.
 
 ### Answer
 
-| Required information | Possible sensors |
-| --- | --- |
-| Road layout, lane markings, traffic signs, and traffic lights | Cameras |
-| Locations and distances of vehicles, pedestrians, and obstacles | Cameras, lidar, and radar |
-| Relative speed of nearby vehicles and obstacles | Radar; successive camera or lidar observations |
-| Nearby obstacles during parking | Ultrasonic sensors and cameras |
-| Geographic position | A Global Navigation Satellite System (GNSS), such as GPS or Galileo |
-| Acceleration and turning motion | An Inertial Measurement Unit (IMU), containing accelerometers and gyroscopes |
-| Speed and distance travelled | Wheel-speed sensors or wheel encoders |
-| Steering angle and operating condition | Steering-angle, battery or fuel, and other internal sensors |
+| Required information                                            | Possible sensors                                                             |
+| --------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Road layout, lane markings, traffic signs, and traffic lights   | Cameras                                                                      |
+| Locations and distances of vehicles, pedestrians, and obstacles | Cameras, lidar, and radar                                                    |
+| Relative speed of nearby vehicles and obstacles                 | Radar; successive camera or lidar observations                               |
+| Nearby obstacles during parking                                 | Ultrasonic sensors and cameras                                               |
+| Geographic position                                             | A Global Navigation Satellite System (GNSS), such as GPS or Galileo          |
+| Acceleration and turning motion                                 | An Inertial Measurement Unit (IMU), containing accelerometers and gyroscopes |
+| Speed and distance travelled                                    | Wheel-speed sensors or wheel encoders                                        |
+| Steering angle and operating condition                          | Steering-angle, battery or fuel, and other internal sensors                  |
 
 GNSS provides a global position reference. IMU and wheel
 measurements help estimate movement between position updates.
@@ -196,3 +211,21 @@ estimation of the car's position and orientation.
 An autonomous car needs information about both its surroundings
 and its own state. Sensors provide measurements; software must
 interpret them and use them for driving decisions.
+
+## Exercise 8 - Line Following
+
+### Question
+
+Implement simple line following using a robot of your choice.
+How does the thickness of the line affect sensor placement?
+How does its curvature affect the robot's maximum speed?
+
+### Answer
+
+I implemented a line follower for my mobile robot in Gazebo using
+three virtual sensor regions in a downward-facing camera image.
+I tested how line width affects sensor placement and how curve
+radius affects the speed at which the robot can follow the line.
+
+See the [experiment log](https://github.com/MonasteryStudent/mobile-robot-ws/blob/main/docs/line-following-experiment.md)
+for the setup, results, and interpretation.
